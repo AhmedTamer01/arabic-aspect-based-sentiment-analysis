@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+venv/
+.env
+*.csv
+*.xlsx
+*.zip
+*.pt
+*.h5
+*.mp4
+archive/
+datasets/
+dataset/
